@@ -179,9 +179,39 @@ public class PharmacieGUI extends JFrame {
     }
 
     private void afficherParCategorie() {
-        String categorie = JOptionPane.showInputDialog("Entrez la catégorie :");
-        detailArea.setText("Liste des médicaments de catégorie " + categorie + " :\n");
-        pharmacie.affichage(categorie);
+        String[] labels = {"Antibiotique", "Anti-Inflammatoire", "Homéopathique"};
+        String label = (String) JOptionPane.showInputDialog(
+                this,
+                "Choisissez la catégorie :",
+                "Afficher par catégorie",
+                JOptionPane.QUESTION_MESSAGE,
+                null,
+                labels,
+                labels[0]);
+
+        if (label == null) return;
+
+        String categorie = switch (label) {
+            case "Antibiotique" -> "Antiboitique";
+            case "Anti-Inflammatoire" -> "AntiInflematoire";
+            case "Homéopathique" -> "Hamiopathique";
+            default -> "";
+        };
+
+        Medicament[] medicaments = pharmacie.getMedicamentsByCategory(categorie);
+        StringBuilder details = new StringBuilder("Liste des médicaments de catégorie ")
+                .append(label)
+                .append(" :\n\n");
+
+        if (medicaments.length == 0) {
+            details.append("Aucun médicament trouvé.");
+        } else {
+            for (Medicament medicament : medicaments) {
+                details.append(medicament).append("\n\n");
+            }
+        }
+
+        detailArea.setText(details.toString());
     }
 
     private void afficherDetails() {

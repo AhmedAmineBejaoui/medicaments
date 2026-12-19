@@ -60,4 +60,10 @@ public class Pharmacie {
     public Medicament[] getMedicaments() {
         return Arrays.copyOf(lesMedicaments, nbMedicaments);
     }
+
+    public Medicament[] getMedicamentsByCategory(String categorie) {
+        return Arrays.stream(getMedicaments())
+                .filter(medicament -> medicament.getClass().getSimpleName().equalsIgnoreCase(categorie))
+                .toArray(Medicament[]::new);
+    }
 }
