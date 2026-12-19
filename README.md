@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# medicaments
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the medicaments source code and existing documentation. · Java
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von medicaments entdecken. · Java
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de medicaments. · Java
+
+</details>
+
+---
+
 # Gestion de pharmacie — Java Swing
 
 Projet pédagogique de programmation orientée objet : gestion d'un catalogue de médicaments en mémoire, avec une interface graphique Swing et une démonstration en console.
