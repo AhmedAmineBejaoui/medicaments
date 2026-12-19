@@ -62,7 +62,6 @@ Aucune bibliothèque externe ni base de données n'est nécessaire.
 - Les données sont perdues à la fermeture ; aucun stockage persistant n'est implémenté.
 - La démonstration console ne constitue pas une suite de tests automatisés avec assertions.
 - Les saisies numériques invalides ou annulées ne sont pas toutes gérées dans l'interface.
-- Le filtrage par catégorie écrit actuellement les résultats dans la console, et non dans le panneau de détails.
 - Les taux de taxe et de remboursement sont des exemples pédagogiques, non des règles médicales, fiscales ou réglementaires validées.
 
 Ce prototype n'est pas destiné à la gestion réelle d'une pharmacie.
